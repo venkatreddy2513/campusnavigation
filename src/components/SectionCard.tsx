@@ -1,6 +1,7 @@
 import {
   Building2,
   Home,
+  UtensilsCrossed,
   Compass,
   Hospital,
   Users,
@@ -40,6 +41,14 @@ function getSectionMeta(section: CampusSection) {
         cardBg: 'bg-indigo-50/85 hover:bg-indigo-100/85 border-indigo-200/80',
         subText: 'text-indigo-800',
         locateHover: 'hover:bg-indigo-200/60 hover:text-indigo-950',
+      }
+    case 'Cafeterias & Food Courts':
+      return {
+        icon: UtensilsCrossed,
+        badge: 'bg-orange-100 text-orange-800',
+        cardBg: 'bg-orange-50/85 hover:bg-orange-100/85 border-orange-200/80',
+        subText: 'text-orange-800',
+        locateHover: 'hover:bg-orange-200/60 hover:text-orange-950',
       }
     case 'Other Places':
       return {

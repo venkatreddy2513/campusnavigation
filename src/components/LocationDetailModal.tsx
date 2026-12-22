@@ -5,6 +5,7 @@ import {
   Crosshair,
   Building2,
   Home,
+  UtensilsCrossed,
   Compass,
   Hospital,
   Users,
@@ -43,6 +44,13 @@ function getSectionAccent(section: CampusSection) {
         banner: 'bg-indigo-50 text-indigo-700',
         pill: 'bg-indigo-100 text-indigo-800',
         subText: 'text-indigo-700',
+      }
+    case 'Cafeterias & Food Courts':
+      return {
+        icon: UtensilsCrossed,
+        banner: 'bg-orange-50 text-orange-700',
+        pill: 'bg-orange-100 text-orange-800',
+        subText: 'text-orange-700',
       }
     case 'Other Places':
       return {

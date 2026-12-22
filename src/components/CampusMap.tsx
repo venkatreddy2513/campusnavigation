@@ -58,6 +58,8 @@ function getMarkerColor(section: CampusLocation['section']): string {
       return '#1d4ed8'
     case 'Hostel Blocks':
       return '#4f46e5'
+    case 'Cafeterias & Food Courts':
+      return '#ea580c'
     case 'Other Places':
       return '#059669'
     case 'Hospital':

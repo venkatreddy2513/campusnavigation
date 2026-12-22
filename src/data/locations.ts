@@ -1,6 +1,7 @@
 export type CampusSection =
   | 'College Blocks'
   | 'Hostel Blocks'
+  | 'Cafeterias & Food Courts'
   | 'Other Places'
   | 'Hospital'
   | 'Staff Quarters'
@@ -27,6 +28,7 @@ export interface CampusLocation {
 export const CAMPUS_SECTIONS: readonly CampusSection[] = [
   'College Blocks',
   'Hostel Blocks',
+  'Cafeterias & Food Courts',
   'Other Places',
   'Hospital',
   'Staff Quarters',
@@ -227,7 +229,23 @@ export const locations: CampusLocation[] = [
     longitude: 77.677963,
   },
 
-  // Section 3: Other Places
+  // Section 3: Cafeterias & Food Courts
+  {
+    section: 'Cafeterias & Food Courts',
+    name: 'North End Canteen',
+    areaLabel: 'Northern Campus',
+    latitude: null, // TODO: [LAT]
+    longitude: null, // TODO: [LNG]
+  },
+  {
+    section: 'Cafeterias & Food Courts',
+    name: 'Nallabagam Canteen',
+    areaLabel: 'Campus Canteen',
+    latitude: 9.5750844,
+    longitude: 77.6781879,
+  },
+
+  // Section 4: Other Places
   {
     section: 'Other Places',
     name: 'Indoor Stadium & Gym',
@@ -241,20 +259,6 @@ export const locations: CampusLocation[] = [
     areaLabel: 'Central Campus',
     latitude: null, // TODO: [LAT]
     longitude: null, // TODO: [LNG]
-  },
-  {
-    section: 'Other Places',
-    name: 'North End Canteen',
-    areaLabel: 'Northern Campus',
-    latitude: null, // TODO: [LAT]
-    longitude: null, // TODO: [LNG]
-  },
-  {
-    section: 'Other Places',
-    name: 'Nallabagam Canteen',
-    areaLabel: 'Campus Canteen',
-    latitude: 9.5750844,
-    longitude: 77.6781879,
   },
 
   // Section 4: Hospital
